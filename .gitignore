@@ -1,0 +1,24 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.eclipse/
+.settings/
+.classpath
+.project
+
+# Spring Boot
+*.log
+spring-shell.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+postgres_*_data/

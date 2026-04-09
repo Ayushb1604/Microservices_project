@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/userdb
+    username: shopflow
+    password: shopflow123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+jwt:
+  secret: shopflow-secret-key-must-be-at-least-256-bits-long-for-hs256
+  expiration: 86400000
